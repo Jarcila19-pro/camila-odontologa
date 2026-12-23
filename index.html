@@ -73,13 +73,19 @@
       <div class="hidden md:block absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-[#0b1d28] to-transparent z-10 pointer-events-none"></div>
       <div class="w-full px-4 md:px-8 lg:px-12 xl:px-16 text-center">
         <span class="font-label-caps text-[#AF9880] tracking-[0.3em] mb-stack-sm block">DRA. CAMILA VALENCIA</span>
-        <h1 class="font-display-xl text-on-surface mb-4 leading-tight">Odontología digital – enfoque miofuncional</h1>
+        <!-- GANCHO DE PORTADA (INICIO): edita título, texto y botones aquí -->
+        <h1 class="font-display-xl text-on-surface mb-4 leading-tight">Sonríe con confianza: tu tratamiento planificado digitalmente antes de empezar</h1>
         <p class="font-body-lg text-on-surface-variant mb-8">
-          Realizamos un diagnóstico preciso; logramos transformaciones estéticas con bases funcionales, garantizando la estabilidad de todos nuestros tratamientos.
+          Valoración con diagnóstico digital y enfoque funcional para diseñar una sonrisa armónica, saludable y estable. Te acompañamos en cada etapa.
         </p>
-        <a href="https://wa.me/573242812322?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20agendar%20una%20valoraci%C3%B3n%20con%20la%20Dra.%20Camila%20Valencia.%20%C2%BFMe%20pueden%20ayudar%3F" target="_blank" class="inline-block bg-transparent border border-[#AF9880] text-[#AF9880] px-10 py-5 rounded-full font-label-caps text-sm tracking-[0.2em] hover:bg-[#AF9880] hover:text-[#0b1d28] transition-all duration-500">
-          INICIAR TRANSFORMACIÓN DIGITAL
-        </a>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#solicitar-valoracion" class="bg-[#AF9880] text-[#0b1d28] px-8 py-4 rounded-full font-label-caps text-sm tracking-[0.2em] hover:shadow-[0_0_30px_rgba(175,152,128,0.35)] transition-all duration-500 hover:scale-[1.02]">
+            SOLICITAR VALORACIÓN
+          </a>
+          <a href="https://wa.me/573242812322?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20agendar%20una%20valoraci%C3%B3n%20con%20la%20Dra.%20Camila%20Valencia.%20%C2%BFMe%20pueden%20ayudar%3F" target="_blank" rel="noopener" class="inline-block bg-transparent border border-[#AF9880] text-[#AF9880] px-8 py-4 rounded-full font-label-caps text-sm tracking-[0.2em] hover:bg-[#AF9880] hover:text-[#0b1d28] transition-all duration-500">
+            HABLAR POR WHATSAPP
+          </a>
+        </div>
       </div>
     </div>
     <div class="w-full md:w-1/2 md:h-auto md:min-h-screen absolute md:relative inset-0 md:inset-auto overflow-hidden">
@@ -262,17 +268,9 @@
 
 <div class="gold-divider w-full"></div>
 
-<!-- Lead Form -->
-<section class="py-section-padding px-gutter bg-surface-container-low">
-  <div class="max-w-5xl mx-auto text-center">
-    <button id="form-toggle-btn" onclick="document.getElementById('form-wrapper').classList.toggle('hidden');this.classList.add('hidden')" class="bg-[#AF9880] text-primary-container px-12 py-5 rounded-full font-label-caps text-sm tracking-[0.2em] transition-all">
-      SOLICITAR VALORACIÓN
-    </button>
-  </div>
-  <div id="form-wrapper" class="hidden max-w-5xl mx-auto mt-stack-lg glass-card p-8 md:p-12 rounded-[2rem] relative overflow-hidden transition-all duration-500">
-    <button onclick="document.getElementById('form-wrapper').classList.add('hidden');document.getElementById('form-toggle-btn').classList.remove('hidden')" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-primary-container flex items-center justify-center border border-[#AF9880]/20 hover:border-[#AF9880] transition-colors cursor-pointer">
-      <span class="material-symbols-outlined text-[#AF9880] text-sm">close</span>
-    </button>
+<!-- Lead Form (siempre abierto) -->
+<section class="py-section-padding px-gutter bg-surface-container-low" id="solicitar-valoracion">
+  <div id="form-wrapper" class="max-w-5xl mx-auto glass-card p-8 md:p-12 rounded-[2rem] relative overflow-hidden">
     <div class="absolute top-0 right-0 w-64 h-64 bg-[#AF9880]/5 blur-3xl rounded-full -translate-y-1/2 translate-x-1/2"></div>
     <div class="grid grid-cols-1 md:grid-cols-5 gap-stack-lg relative z-10">
       <div class="md:col-span-2">

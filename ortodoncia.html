@@ -371,17 +371,9 @@
 
   <div class="gold-divider w-full"></div>
 
-  <!-- Lead Form -->
-  <section class="py-section-padding px-gutter bg-surface-container-low">
-    <div class="max-w-5xl mx-auto text-center">
-      <button id="form-toggle-btn" onclick="document.getElementById('form-wrapper').classList.toggle('hidden');this.classList.add('hidden')" class="bg-[#AF9880] text-primary-container px-12 py-5 rounded-full font-label-caps text-sm tracking-[0.2em] transition-all">
-        SOLICITAR VALORACIÓN
-      </button>
-    </div>
-    <div id="form-wrapper" class="hidden max-w-5xl mx-auto mt-stack-lg glass-card p-8 md:p-12 rounded-[2rem] relative overflow-hidden transition-all duration-500">
-      <button onclick="document.getElementById('form-wrapper').classList.add('hidden');document.getElementById('form-toggle-btn').classList.remove('hidden')" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-primary-container flex items-center justify-center border border-[#AF9880]/20 hover:border-[#AF9880] transition-colors cursor-pointer">
-        <span class="material-symbols-outlined text-[#AF9880] text-sm">close</span>
-      </button>
+  <!-- Lead Form (siempre abierto) -->
+  <section class="py-section-padding px-gutter bg-surface-container-low" id="solicitar-valoracion">
+    <div id="form-wrapper" class="max-w-5xl mx-auto glass-card p-8 md:p-12 rounded-[2rem] relative overflow-hidden">
       <div class="absolute top-0 right-0 w-64 h-64 bg-[#AF9880]/5 blur-3xl rounded-full -translate-y-1/2 translate-x-1/2"></div>
       <div class="grid grid-cols-1 md:grid-cols-5 gap-stack-lg relative z-10">
         <div class="md:col-span-2">
